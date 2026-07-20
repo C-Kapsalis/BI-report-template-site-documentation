@@ -27,8 +27,11 @@ Open `the live report <https://bi-report-template-site.vercel.app/>`_
 and click Tutorial in the top right, next to Report. That link is
 what switches the same canvas into its coached, spotlight-driven mode.
 
-.. image:: /_static/screenshots/00-click-tutorial-link.png
-   :alt: The live report's top navigation bar, with Report, Tutorial, Info, and Guides links, and the Tutorial link is the one to click.
+.. figure:: /_static/screenshots/00-click-tutorial-link.png
+   :alt: The live report's top navigation bar in dark green, showing four links in the top right: Report (the current page, boxed), Tutorial, Info, and Guides. The Tutorial link is the one to click to enter the coached walkthrough.
+
+   The live report's navigation bar. Click Tutorial to switch into the
+   coached walkthrough.
 
 2. Start blank
 ------------------
@@ -42,8 +45,11 @@ hard-coded.
    selected" empty state. Save as
    docs/_static/screenshots/01-blank-canvas.png.
 
-.. image:: /_static/screenshots/01-blank-canvas.png
-   :alt: The report canvas immediately after opening the tutorial, with Set Bars and Set Lines both at (None), showing a "No measures selected" message in the chart and a "Nothing to show in the matrix" message below it.
+.. figure:: /_static/screenshots/01-blank-canvas.png
+   :alt: The report canvas immediately after opening the tutorial. Two dropdown selectors, Set Lines and Set Bars, both read (None). Below them, a large empty chart panel shows the heading "No measures selected," with instructions to pick a measure in Set Bars or Set Lines. Below that, the Set Drilldown Matrix Dimensions and Set Additional Matrix Measures selectors sit above an empty matrix panel reading "Nothing to show in the matrix."
+
+   The blank canvas: no measure chosen yet, so the chart and matrix
+   both show their empty state.
 
 3. Set Bars, the columns
 ----------------------------
@@ -62,8 +68,11 @@ Set Lines and pick Emails Delivery Rate %, the health of the
 deliverability gate. The chart now shows volume against the gate,
 month by month.
 
-.. image:: /_static/screenshots/02-bars-and-lines-set.png
-   :alt: The combo chart after Set Bars is Emails Sent # and Set Lines is Emails Delivery Rate %, showing monthly columns for sent volume with a line for the delivery rate drawn over them.
+.. figure:: /_static/screenshots/02-bars-and-lines-set.png
+   :alt: A combo chart titled "Custom view," with Set Bars set to Emails Sent # and Set Lines set to Emails Delivery Rate %. Blue columns for sent volume run along the bottom axis by month, from August 2025 through July 2026, each labeled with its value in the millions. A dark green line for delivery rate runs across the top of the chart, close to 100 percent, with each month's percentage labeled.
+
+   Set Bars as Emails Sent # and Set Lines as Emails Delivery Rate %,
+   drawn as columns and a line on their own axes.
 
 5. Plot By and the Timeframe
 ---------------------------------
@@ -85,8 +94,11 @@ Email Sent Date, then tick just August 2025 and September 2025: the
 chart narrows to those two months. Tick Select all again to clear the
 filter. Mailing List works the same way, one tick or untick at a time.
 
-.. image:: /_static/screenshots/03-slicers-filtered.png
-   :alt: The chart narrowed to only August and September 2025 after unticking Select all and ticking just those two months in the Email Sent Date slicer.
+.. figure:: /_static/screenshots/03-slicers-filtered.png
+   :alt: The same combo chart and its selectors, now showing only two columns, August 2025 and September 2025, after the Email Sent Date slicer on the right was filtered to just those two months (Select all unticked, only August 2025 and September 2025 ticked). The Plot By panel above it shows Email Sent Month selected, and the Timeframe toggle is set to Month.
+
+   The Email Sent Date slicer filtered to August and September 2025
+   only; the chart narrows to match.
 
 7. The matrix follows along
 --------------------------------
@@ -99,8 +111,11 @@ it), or neither, a totals-only row. Set Additional Matrix Measures adds
 columns like Open Rate % or CTR %. The Total row always recomputes
 from the parts, and respects the slicers.
 
-.. image:: /_static/screenshots/04-matrix-drilldown.png
-   :alt: The matrix with August 2025 expanded into its individual sends as sub-rows, with both Email Sent Month and Individual Send selected in Set Drilldown Matrix Dimensions.
+.. figure:: /_static/screenshots/04-matrix-drilldown.png
+   :alt: The matrix table with Set Drilldown Matrix Dimensions and Set Additional Matrix Measures both set to "Multiple selections." The August 2025 row is expanded, its collapse icon showing it is open, into individual send rows below it, such as "2025-08-03_Weekly_Digest" and "2025-08-06_Product_Update," each with its own Emails Sent #, Emails Delivered #, Emails Delivery Rate %, Email Bounces #, and Email Bounce Rate % values.
+
+   August 2025 expanded in the matrix, showing each individual send
+   beneath its month total.
 
 8. Save it as a bookmark
 ------------------------------
@@ -111,8 +126,11 @@ something that states the question ("Reach vs delivery"), and save.
 The bookmark appears as a dashed chip, stored in the browser
 (``localStorage``); no account is needed.
 
-.. image:: /_static/screenshots/05-save-bookmark.png
-   :alt: The "Save current view" panel open next to the built-in bookmarks, with a name typed into the highlighted input field, ready to save as a custom bookmark.
+.. figure:: /_static/screenshots/05-save-bookmark.png
+   :alt: The bookmark bar at the top of the report, showing four built-in view buttons, Email Overview, Monthly Report, Engagement, and List Health, followed by an open text input with a name typed in and a Save button, both outlined to show they are active, next to a close (X) icon. Below the bar, the combo chart from the current custom view is visible.
+
+   Naming a custom bookmark before saving it, alongside the four
+   built-in views.
 
 9. Click a built-in bookmark
 ---------------------------------
