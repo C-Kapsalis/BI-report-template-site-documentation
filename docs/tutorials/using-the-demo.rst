@@ -43,7 +43,7 @@ hard-coded.
    docs/_static/screenshots/01-blank-canvas.png.
 
 .. image:: /_static/screenshots/01-blank-canvas.png
-   :alt: The report canvas immediately after opening the tutorial, with no chart or matrix yet, showing an empty-state message because no slicer has a value selected.
+   :alt: The report canvas immediately after opening the tutorial, with Set Bars and Set Lines both at (None), showing a "No measures selected" message in the chart and a "Nothing to show in the matrix" message below it.
 
 3. Set Bars, the columns
 ----------------------------
@@ -56,18 +56,14 @@ the volume sent each month.
 4. Set Lines, the line
 ---------------------------
 
-Now the line, drawn on its own right-hand axis so a different scale
-reads cleanly against the columns. Open Set Lines and pick Emails
-Delivered #, what actually reached an inbox. The chart now shows reach
-against delivery, month by month.
-
-.. Screenshot to take: after both Set Bars (Emails Sent #) and Set
-   Lines (Emails Delivered #) are chosen, showing the combo chart with
-   both the columns and the line plotted together. Save as
-   docs/_static/screenshots/02-bars-and-lines-set.png.
+Now the line, drawn on its own right-hand axis so a genuinely different
+scale, a percentage against a raw count, reads cleanly on its own. Open
+Set Lines and pick Emails Delivery Rate %, the health of the
+deliverability gate. The chart now shows volume against the gate,
+month by month.
 
 .. image:: /_static/screenshots/02-bars-and-lines-set.png
-   :alt: The combo chart after Set Bars is Emails Sent # and Set Lines is Emails Delivered #, showing monthly columns for sent volume with a line for delivered volume drawn over them.
+   :alt: The combo chart after Set Bars is Emails Sent # and Set Lines is Emails Delivery Rate %, showing monthly columns for sent volume with a line for the delivery rate drawn over them.
 
 5. Plot By and the Timeframe
 ---------------------------------
@@ -84,37 +80,27 @@ it back to Email Sent Month.
 
 Below Plot By are two more slicers: Email Sent Date and Mailing List.
 They behave like real Power BI slicers: tick and untick values and the
-whole page refilters, chart and matrix together. Untick a mailing list
-and watch both redraw; tick Select all to clear the filter again.
-(These two dimensions come straight off the data: a send's date and
-its list.)
-
-.. Screenshot to take: with one Mailing List value unticked (for
-   example, unticking "Legacy blog signups"), showing both the chart
-   and the matrix redrawn with fewer rows or a visibly smaller total
-   than before the filter was applied. Save as
-   docs/_static/screenshots/03-slicers-filtered.png.
+whole page refilters, chart and matrix together. Untick Select all in
+Email Sent Date, then tick just August 2025 and September 2025: the
+chart narrows to those two months. Tick Select all again to clear the
+filter. Mailing List works the same way, one tick or untick at a time.
 
 .. image:: /_static/screenshots/03-slicers-filtered.png
-   :alt: The chart and matrix after unticking one mailing list in the Mailing List slicer, both redrawn to reflect only the remaining lists.
+   :alt: The chart narrowed to only August and September 2025 after unticking Select all and ticking just those two months in the Email Sent Date slicer.
 
 7. The matrix follows along
 --------------------------------
 
 Below the chart is the matrix: every month of email, with sent,
-delivered, delivery rate, bounces, bounce rate, and complaints. Click
-the plus sign on any month to drill into its individual sends, and use
-Set Additional Matrix Measures to add columns like Open Rate % or
-CTR %. The Total row always recomputes from the parts, and respects
-the slicers.
-
-.. Screenshot to take: one month expanded (the plus sign clicked) to
-   show its individual sends as sub-rows, with Open Rate % or CTR %
-   added as an extra column through Set Additional Matrix Measures.
-   Save as docs/_static/screenshots/04-matrix-drilldown.png.
+delivered, delivery rate, bounces, bounce rate, and complaints. Set
+Drilldown Matrix Dimensions controls whether it shows Email Sent
+Month, Individual Send, both (click the plus sign on a month to expand
+it), or neither, a totals-only row. Set Additional Matrix Measures adds
+columns like Open Rate % or CTR %. The Total row always recomputes
+from the parts, and respects the slicers.
 
 .. image:: /_static/screenshots/04-matrix-drilldown.png
-   :alt: The matrix with one month drilled down into its individual sends, with an extra measure column (Open Rate % or CTR %) added through Set Additional Matrix Measures.
+   :alt: The matrix with August 2025 expanded into its individual sends as sub-rows, with both Email Sent Month and Individual Send selected in Set Drilldown Matrix Dimensions.
 
 8. Save it as a bookmark
 ------------------------------
@@ -125,12 +111,8 @@ something that states the question ("Reach vs delivery"), and save.
 The bookmark appears as a dashed chip, stored in the browser
 (``localStorage``); no account is needed.
 
-.. Screenshot to take: the "Save current view" panel open, with a name
-   typed in (for example "Reach vs delivery"), just before clicking
-   Save. Save as docs/_static/screenshots/05-save-bookmark.png.
-
 .. image:: /_static/screenshots/05-save-bookmark.png
-   :alt: The save-current-view panel with the name "Reach vs delivery" typed in, ready to be saved as a custom bookmark.
+   :alt: The "Save current view" panel open next to the built-in bookmarks, with a name typed into the highlighted input field, ready to save as a custom bookmark.
 
 9. Click a built-in bookmark
 ---------------------------------
@@ -139,14 +121,6 @@ Now click a built-in view; Engagement is a good one. Watch every
 slicer snap to that view's saved selection: Set Bars, Set Lines, Plot
 By, the filters, and the matrix all redraw. Nothing navigated; the
 canvas changed its mind.
-
-.. Screenshot to take: the full canvas immediately after clicking the
-   Engagement bookmark, showing its chart, matrix, and slicer values
-   all snapped to that saved view. Save as
-   docs/_static/screenshots/06-builtin-bookmark-applied.png.
-
-.. image:: /_static/screenshots/06-builtin-bookmark-applied.png
-   :alt: The canvas after clicking the Engagement bookmark, with the chart, matrix, and every slicer snapped to that bookmark's saved selection.
 
 10. Come back to the saved one
 ------------------------------------

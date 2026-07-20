@@ -3,10 +3,14 @@ Campaigns over time and revenue
 
 Pairs with the Monthly Report bookmark. About a two-minute read.
 
-The Monthly Report bookmark is the monthly report: volumes, rates, and
-revenue on one canvas, month by month, with every send itemized in the
-matrix below. It is the view to open first, and the view to end on,
-because email's case to the business is made in currency, not clicks.
+Open the Monthly Report bookmark to see send volumes complete with the
+various rates and bottom-line revenue on one report. This information
+is broken down month by month to show overall progress, which can then
+be broken down further by individual send to show the impact of each
+one.
+
+This is the view to open first, and the view to end on, because
+email's case to the business is made in currency, not clicks.
 
 Email earns its keep quietly
 --------------------------------
@@ -23,9 +27,19 @@ Read the months as cadence, not verdicts
 
 Send volume should rise and fall with the calendar (gifting season,
 sales), never spike without reason; sudden volume surges hurt sender
-reputation. A month's rates judge the program; a send's rates judge the
-send. Keep the two straight: monthly CTOR for the trend, per-send CTR
-against the band for the individual verdict. See :doc:`ctr-vs-ctor`.
+reputation. Reading engagement here needs one clear separation.
+
+For overall monthly engagement, read CTOR (clicks divided by opens). A
+month blends dozens of sends together, and CTOR is the click metric
+built to survive that blending.
+
+For one send's engagement, read CTR (clicks divided by delivered)
+against the two-to-five-percent band. CTR is a per-send verdict; on a
+monthly aggregate it blurs distinct sends together and stops meaning
+anything, which is why the report only draws the band on the
+Individual Send axis.
+
+See :doc:`ctr-vs-ctor` for the full reasoning.
 
 Revenue per send belongs in the matrix
 --------------------------------------------
