@@ -84,11 +84,9 @@ the full breakdown.
    explanation/one-canvas-philosophy
    for-marketers
    for-bi-engineers
-   how-to/swap-in-your-own-data
-   how-to/deploy-to-vercel
 
 Reading roadmap
--------------------
+~~~~~~~~~~~~~~~~~~~
 
 If you build the report, read two pages, in order:
 
@@ -113,16 +111,6 @@ in order:
    :doc:`explanation/ctr-vs-ctor`,
    :doc:`explanation/list-health-and-erosion`, and
    :doc:`explanation/campaigns-and-revenue`.
-
-If you are forking this repository to run your own copy of the demo
-itself, rather than either reading or building the report it teaches:
-:doc:`how-to/swap-in-your-own-data` and :doc:`how-to/deploy-to-vercel`.
-
-Live demo: `try the one-canvas email report
-<https://bi-report-template-site.vercel.app/>`_, or take `the coached,
-interactive tutorial <https://bi-report-template-site.vercel.app/tutorial>`_
-first. The written, prose form of the same tutorial, with screenshots, is
-:doc:`tutorials/using-the-demo`.
 
 Source: this documentation lives in `BI-report-template-site-documentation
 <https://github.com/C-Kapsalis/BI-report-template-site-documentation>`_,
