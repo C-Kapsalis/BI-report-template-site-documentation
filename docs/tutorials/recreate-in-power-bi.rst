@@ -1,4 +1,4 @@
-Tutorial: recreate this template in Power BI Desktop
+Documentation for BI developers
 ========================================================
 
 This demo is a web replica of a report pattern built natively in Power
