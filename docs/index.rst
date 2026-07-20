@@ -44,7 +44,7 @@ engineer can build it without inventing anything, and any marketer can learn
 it once and reuse that knowledge across every recurring question. The second
 is the documentation that carries both of them through it: guides that ease
 report consumers into the principles of data visualization and remind them
-of the theoretical underpinnings of their position, and a tutorial that
+of the theoretical underpinnings of their position, and a how-to guide that
 walks an engineer through building the same pattern for real.
 
 Contents of this guide
@@ -82,7 +82,7 @@ the roadmap below for the full breakdown.
    explanation/documentation-paradigm
    explanation/one-canvas-philosophy
    for-marketers
-   tutorials/recreate-in-power-bi
+   how-to/recreate-in-power-bi
 
 Reading roadmap
 ~~~~~~~~~~~~~~~~~~~
@@ -90,7 +90,7 @@ Reading roadmap
 If you build reports, read two pages, in order:
 
 #. :doc:`explanation/one-canvas-philosophy`
-#. :doc:`tutorials/recreate-in-power-bi`
+#. :doc:`how-to/recreate-in-power-bi`
 
 If you read/consume reports, start at :doc:`for-marketers` and go through it
 in order:

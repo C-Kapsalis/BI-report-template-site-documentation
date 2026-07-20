@@ -65,7 +65,7 @@ rates need to be recomputed from summed parts, never averaged).
 
 The pattern comes from professional BI practice. In Power BI it is built
 with field parameters, bookmarks, and the selection pane, and a reader
-can :doc:`rebuild it there themselves <../tutorials/recreate-in-power-bi>`.
+can :doc:`rebuild it there themselves <../how-to/recreate-in-power-bi>`.
 But the idea is tool-agnostic: separate the questions (bookmarks) from
 the machinery (one canvas), and both get better.
 

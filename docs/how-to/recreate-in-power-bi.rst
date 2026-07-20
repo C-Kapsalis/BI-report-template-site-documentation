@@ -1,10 +1,15 @@
-Documentation for BI developers
+How to recreate this template in Power BI Desktop
 ========================================================
 
 This demo is a web replica of a report pattern built natively in Power
-BI. This tutorial builds the same interaction model there: one canvas,
+BI. This guide builds the same interaction model there: one canvas,
 field-parameter selectors, and bookmarks, using the same fictional
 dataset the live demo runs on. Allow about an hour the first time.
+
+This assumes basic familiarity with Power BI Desktop already, building
+a data model, writing a DAX measure, placing a visual on a page; it
+does not re-teach those, only how to assemble them into this specific
+pattern.
 
 You will need: Power BI Desktop (free). Two CSV files, ``Campaigns.csv``
 and ``Calendar.csv``, are provided in the
