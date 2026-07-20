@@ -72,18 +72,17 @@ Audience
 -----------
 
 This documentation serves two distinct readers, with very different
-amounts of it meant for each: :doc:`for-bi-engineers`, who build the
-report, and :doc:`for-marketers`, who read it. Each of those pages
-gathers everything meant for that reader; see the roadmap below for
-the full breakdown.
+amounts of it meant for each: the BI engineer who builds the report,
+and the marketer who reads it, gathered at :doc:`for-marketers`. See
+the roadmap below for the full breakdown.
 
 .. toctree::
    :maxdepth: 1
 
    explanation/documentation-paradigm
    explanation/one-canvas-philosophy
+   tutorials/recreate-in-power-bi
    for-marketers
-   for-bi-engineers
 
 Reading roadmap
 ~~~~~~~~~~~~~~~~~~~
