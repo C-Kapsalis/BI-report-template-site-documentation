@@ -84,6 +84,7 @@ the roadmap below for the full breakdown.
    for-marketers
    Documentation for BI developers <how-to/recreate-in-power-bi>
    contributing
+   related-projects
 
 Reading roadmap
 ~~~~~~~~~~~~~~~~~~~
