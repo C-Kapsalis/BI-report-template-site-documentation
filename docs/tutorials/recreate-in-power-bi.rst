@@ -46,17 +46,25 @@ together in the field list; a common convention is an x/y prefix:
 3. Build the single canvas
 --------------------------------
 
-One report page:
+One report page, using three ordinary Power BI visuals; if you have not
+built these before, Microsoft's own documentation covers each one
+precisely and is worth reading alongside this step:
 
-- A line and clustered column chart: x-axis from ``x-Plot Specific 1``,
-  legend from ``x-Plot Specific 2``, values from ``y-Plot Specific``.
-  (Power BI will happily put counts and rates on two y-axes; to avoid a
-  dual axis, as this web demo does, build two stacked visuals instead,
-  one per unit family, sharing the x axis.)
-- A matrix: rows from campaign name, values from the same
-  ``y-Plot Specific`` parameter.
-- Three slicers, one per field parameter (the measures slicer set to
-  multi-select), plus a relative-date slicer.
+- A `line and clustered column chart
+  <https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-combo-chart>`_:
+  x-axis from ``x-Plot Specific 1``, legend from ``x-Plot Specific 2``,
+  values from ``y-Plot Specific``. (Power BI will happily put counts and
+  rates on two y-axes; to avoid a dual axis, as this web demo does,
+  build two stacked visuals instead, one per unit family, sharing the x
+  axis.)
+- A `matrix
+  <https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-matrix-visual>`_:
+  rows from campaign name, values from the same ``y-Plot Specific``
+  parameter.
+- Three `slicers
+  <https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers>`_,
+  one per field parameter (the measures slicer set to multi-select),
+  plus a relative-date slicer.
 
 Changing a slicer now redraws both visuals. That is the whole engine.
 
@@ -88,11 +96,23 @@ The menu is the selection-pane show and hide trick:
 6. Check it against the demo
 ----------------------------------
 
-Open the demo side by side and verify the behaviors match: selectors
-drive both visuals, bookmarks snap all selectors at once, and the menu
-opens, applies a view, and closes. If a bookmark unexpectedly changes
-filters that were not intended, revisit which bookmarks capture Data and
-which only capture Display.
+Open the `live demo <https://bi-report-template-site.vercel.app/>`_ side
+by side and verify the behaviors match: selectors drive both visuals,
+bookmarks snap all selectors at once, and the menu opens, applies a
+view, and closes. If a bookmark unexpectedly changes filters that were
+not intended, revisit which bookmarks capture Data and which only
+capture Display.
+
+Before you ship it
+----------------------
+
+Getting the mechanism right is not the same as getting the report
+right. The three field parameters, the axis assignments, the
+benchmarks drawn on the chart, all of that content belongs to the
+domain, not the tool. Before handing the report back, sit down with the
+marketing team (or whichever function you built it for) and walk the
+glossary and the built-in views together; a mechanically correct report
+still fails its reader if the wrong measure sits on the wrong axis.
 
 Next: :doc:`swap real exports into the web demo
 <../how-to/swap-in-your-own-data>`, or read
