@@ -82,7 +82,7 @@ the roadmap below for the full breakdown.
    explanation/documentation-paradigm
    explanation/one-canvas-philosophy
    for-marketers
-   how-to/recreate-in-power-bi
+   Documentation for BI developers <how-to/recreate-in-power-bi>
 
 Reading roadmap
 ~~~~~~~~~~~~~~~~~~~
