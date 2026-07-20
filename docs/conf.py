@@ -3,7 +3,7 @@
 # Deliberately minimal: two extensions, the Read the Docs theme, nothing
 # else. No autodoc, no napoleon, no custom directives.
 
-project = 'Marketing BI report template site'
+project = 'Marketing BI report template'
 copyright = '2026, Christoforos Kapsalis'
 author = 'Christoforos Kapsalis'
 release = '0.2.0'
