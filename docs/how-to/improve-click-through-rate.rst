@@ -1,7 +1,7 @@
 How to improve click-through rate
 =====================================
 
-A low CTR with healthy opens is a copy problem: the subject earned
+A low CTR with healthy opens is a copy problem: the subject line earned
 the open and the body squandered it. This walks through confirming
 that diagnosis and what to change.
 

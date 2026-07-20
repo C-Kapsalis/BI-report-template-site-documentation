@@ -106,10 +106,8 @@ in order:
    :doc:`how-to/improve-open-rates`,
    :doc:`how-to/improve-click-through-rate`, and
    :doc:`how-to/prioritize-campaigns-by-revenue`.
-#. The reference, to look things up in as they come up:
-   :doc:`reference/glossary`, :doc:`reference/data-model`,
-   :doc:`reference/bookmark-shape`, and
-   :doc:`reference/routes-and-components`.
+#. The :doc:`reference/glossary`, to look up a metric definition as it
+   comes up.
 #. The explanation guides behind each built-in view, in any order:
    :doc:`explanation/deliverability-and-send-quality`,
    :doc:`explanation/ctr-vs-ctor`,

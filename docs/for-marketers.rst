@@ -39,16 +39,12 @@ more of.
 Reference
 ------------
 
-One definition per metric, the field-by-field data model, and the
-mechanics behind bookmarks and routes, to look up as needed.
+One definition per metric, to look up as needed.
 
 .. toctree::
    :maxdepth: 1
 
    reference/glossary
-   reference/data-model
-   reference/bookmark-shape
-   reference/routes-and-components
 
 Explanation
 ---------------

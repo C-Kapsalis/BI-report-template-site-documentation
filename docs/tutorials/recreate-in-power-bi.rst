@@ -13,8 +13,7 @@ parameter, then Fields.
 1. Model the data
 ---------------------
 
-Import two tables mirroring the demo's :doc:`data model
-<../reference/data-model>`:
+Import two tables mirroring the demo's data model:
 
 - Campaigns: one row per send, with name, subject, sent date, type,
   list, sent, delivered, bounces, opens, clicks, unsubscribes,
