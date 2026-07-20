@@ -3,9 +3,8 @@ Documentation for BI developers
 
 This demo is a web replica of a report pattern built natively in Power
 BI. This tutorial builds the same interaction model there: one canvas,
-field-parameter selectors, bookmarks, and a hamburger menu, using the
-same fictional dataset the live demo runs on. Allow about an hour the
-first time.
+field-parameter selectors, and bookmarks, using the same fictional
+dataset the live demo runs on. Allow about an hour the first time.
 
 You will need: Power BI Desktop (free). Two CSV files, ``Campaigns.csv``
 and ``Calendar.csv``, are provided in the
@@ -124,37 +123,21 @@ revenue by month), then use View, then Bookmarks, then Add, following
 <https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-bookmarks>`_.
 In the bookmark's options keep Data checked (it captures slicer state)
 and give it a question-shaped name ("Monthly Report"). Repeat per
-recurring question. Add a `bookmark navigator
-<https://learn.microsoft.com/en-us/power-bi/create-reports/button-navigators>`_
-(Insert, then Buttons, then Navigator, then Bookmark navigator) for a
-clickable bookmark bar.
+recurring question. Then build `a bookmark navigator
+<https://learn.microsoft.com/en-us/power-bi/create-reports/button-navigators?tabs=powerbi-desktop>`_
+(Insert, then Buttons, then Navigator, then Bookmark navigator)
+following that same Microsoft tutorial, for a clickable bar that stays
+in sync as bookmarks are added, removed, or renamed.
 
-5. Build the hamburger menu
----------------------------------
-
-The menu is the `Selection pane
-<https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-bookmarks#visibility-using-the-selection-pane>`_
-show and hide trick:
-
-1. Insert a rectangle panel plus a button list of the channels and views
-   along the left edge; group them in the Selection pane.
-2. Create a bookmark named "menu open" with the group visible, and
-   "menu closed" with it hidden. In both, untick Data (these bookmarks
-   control visibility only, never slicers).
-3. Insert a menu button whose action applies "menu open", and a close
-   button inside the panel that applies "menu closed".
-4. Each menu entry's action applies one of the data bookmarks; submenu
-   entries can live in their own group with its own open and close pair.
-
-6. Check it against the demo
+5. Check it against the demo
 ----------------------------------
 
 Open the `live demo <https://bi-report-template-site.vercel.app/>`_ side
 by side and verify the behaviors match: selectors drive both visuals,
-bookmarks snap all selectors at once, and the menu opens, applies a
-view, and closes. If a bookmark unexpectedly changes filters that were
-not intended, revisit which bookmarks capture Data and which only
-capture Display.
+and the bookmark navigator snaps all selectors at once for each saved
+view. If a bookmark unexpectedly changes filters that were not
+intended, revisit which bookmarks capture Data and which only capture
+Display.
 
 Before you ship it
 ----------------------

@@ -8,7 +8,7 @@ needs cleaning before it drags down deliverability for every list.
 1. Check the Email Overview bookmark for a bounce or complaint spike
 --------------------------------------------------------------------
 
-Look at the Flags column in the matrix for any month. A flagged send
+Look at the Email Complaints # column in the matrix for any month. A flagged send
 usually points at one list. Use the Mailing List slicer to isolate it
 and confirm: a hard bounce rate climbing while volume holds steady is
 list hygiene lapsing, and a complaint rate at or above 0.1% of

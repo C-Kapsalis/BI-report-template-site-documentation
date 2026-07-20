@@ -9,7 +9,7 @@ that matches your data.
 --------------------------------------------------
 
 Look at the gap between sent (columns) and delivered (line) each month,
-and the Flags column in the matrix.
+and the Email Complaints column in the matrix.
 
 - Delivery at ninety-five percent or above everywhere: the gate is open,
   go to step two.
@@ -49,7 +49,7 @@ then check its open rate.
 3. Open List Health: check the asset beneath
 --------------------------------------------------
 
-Read net change by list, and the Flags column of the matrix.
+Read net change by list, and the Email Complaints column of the matrix.
 
 - Every list flat or growing: healthy, go to step four.
 - One segment eroding month after month (the demo's legacy blog
