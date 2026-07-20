@@ -5,30 +5,32 @@ Open-source software gets documented as a matter of course: a README, a
 tutorial, a reference, an explanation of why the design is the way it is.
 A Power BI report almost never does. A report ships to the people who
 have to read it and act on it with nothing beyond the report itself: no
-glossary stating what CTOR means or why it exists alongside CTR, no guide
-on what order to read the visuals in, no explanation of why a benchmark
-that holds for one send says nothing about a month of sends. The reader
-is left reverse-engineering the tool's mechanics and the domain's
-judgment calls at the same time, with no equivalent of a tutorial or a
-glossary to shorten the climb.
+glossary stating what the dimensions and metrics showcased describe or why and how 
+they are to be used with each other; no guide on what order to read the visuals in; 
+no explanation of the best practice-commanded processes that make up their digital marketing
+discipline. The reader is left reverse-engineering the tool's mechanics, with no
+equivalent of a tutorial or a glossary to shorten the climb. At the same time, especially
+for junior practitioners, they might be struggling with finding out which of their tasks
+can be benefited from consuming reports. 
 
 This project treats a report the way a well-run software project treats
 its code: as something that deserves a tutorial, how-to guides, a
 reference, and an explanation, organized with the same
 `Diátaxis <https://diataxis.fr/>`_ discipline this documentation itself
 follows. The report and its documentation are one artifact, not two: the
-glossary here is the single source of truth for every metric definition,
-and the in-app glossary and selector hints restate it rather than
-maintaining a second, competing definition.
+glossary here is the single source of truth for every metric definition
+of the example discussed.
 
 Bridging domain expertise and technical fluency
 -------------------------------------------------
 
-The intended reader has real domain expertise: they understand email
-marketing, deliverability, and what a subject line problem looks like.
-What they do not have is BI fluency: field parameters, bookmarks, or why
-a particular control exists on the canvas at all. Most BI documentation,
-on the rare occasions it exists, is written backwards from that: for the
+The intended reader should have real domain expertise but they could also lack it, `as 
+a recent study suggests <https://www.adweek.com/brand-marketing/two-thirds-of-american-marketers-would-fail-a-basic-marketing-test/>`_
+They need to understand email marketing, deliverability, and what a subject line problem looks like.
+In any case, it is supposed that they lack BI fluency: using field parameters, bookmarks, or 
+navigating the output of different visuals is not familiar practice to them.
+
+Most BI documentation, on the rare occasions it exists, is written backwards from that: for the
 analyst building the report, not the person reading it. This project
 inverts the order deliberately. The primary reader is the marketer with
 no data team; the person adapting the template or rebuilding it in Power
@@ -51,14 +53,11 @@ What this looks like applied to a report
   :doc:`../tutorials/using-the-demo`, for a reader using a keyboard or
   screen reader, or returning later to check one step.
 - How-to guides written to branch on what a reader's own data actually
-  shows, not as one linear checklist, because two readers looking at two
-  different reports are rarely solving the same problem. See
+  shows and how it can help them with their tasks. See
   :doc:`../how-to/read-your-email-report`.
-- A governed reference: one canonical definition per metric, each stated
-  with the unit of judgment it is valid for, so a per-send benchmark can
-  never quietly get applied to a monthly aggregate. See
+- A governed reference: one canonical definition per metric and dimension. See
   :doc:`../reference/glossary`.
-- An explanation for each built-in view, stating the marketing thinking
+- An explanation for each built-in bookmark, stating the marketing thinking
   behind it, not just the mechanics of the chart. See
   :doc:`deliverability-and-send-quality`,
   :doc:`ctr-vs-ctor`, :doc:`list-health-and-erosion`, and

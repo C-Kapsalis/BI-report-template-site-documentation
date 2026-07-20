@@ -32,10 +32,9 @@ slicers:
 
 A "page" in the old model becomes a bookmark in this one: a saved
 pre-selection of the slicers (plus the time grain and filters) that
-answers one recurring question. "Is deliverability slipping?" is the
-Email Overview bookmark. "Is the list growing or churning?" is List
-Health. Applying a bookmark does not navigate anywhere; the canvas simply
-changes its mind.
+answers one recurring question. "Is deliverability slipping?" is answered through the 
+"Email Overview" bookmark. "Is the list growing or churning?" is answered by "List
+Health".
 
 What this buys you
 ---------------------
@@ -49,17 +48,10 @@ same page.
 thirty seconds, not a new report page. A one-off question costs nothing
 at all: set the selectors, read, move on.
 
-**Guardrails live in one place.** Because all reading flows through one
-canvas, the canvas can encode judgment. This template puts Set Bars on
-the left axis and Set Lines on the right rather than forcing different
-units onto one scale, hides list measures when a reader plots by
-Individual Send (a list is not a send), and objects when asked for CTR on
-a monthly axis (CTR is a per-send verdict). Build a rule once and every
-view inherits it.
-
-**Menus become navigation of views, not pages.** The hamburger menu holds
-the saved views. In this demo only Email is stocked, but the pattern
-scales to a full marketing report without adding a single page.
+**Visualization guardrails live in one place.** Because all reading flows through one
+canvas, the canvas can encode judgment. For example, the main plot of this this 
+template utilizes a secondary axis to avoid forcing different units onto one
+scale. Build a rule once and every view inherits it.
 
 The trade-offs, honestly
 ---------------------------
@@ -68,8 +60,8 @@ A single canvas cannot do bespoke layouts; a cohort triangle or an
 annotated executive summary still deserves its own page. And the pattern
 depends on discipline in the catalogs: selectors are only trustworthy if
 each measure has one canonical definition (this project keeps them in the
-:doc:`../reference/glossary`) and the aggregation rules are right (rates
-recomputed from summed parts, never averaged).
+:doc:`../reference/glossary`) and the aggregation rules are right (for example,
+rates need to be recomputed from summed parts, never averaged).
 
 The pattern comes from professional BI practice. In Power BI it is built
 with field parameters, bookmarks, and the selection pane, and a reader
@@ -81,10 +73,9 @@ Whose judgment this needs
 -----------------------------
 
 Building the canvas is a BI engineer's job; deciding what belongs on it
-is not. Which measure sits on the left axis versus the right, what
-counts as a healthy delivery rate, whether a bounce spike is routine or
-urgent, none of that is readable from the data model. It is a marketing
-judgment call, and this template only stays trustworthy if the engineer
+is not. It is a marketing judgment call to list the measures that should 
+lie under each selector and the dimensions they can be filtered or 
+broken down by.  This template only stays trustworthy if the engineer
 building it gets that judgment from the marketing team rather than
 guessing. Treat the :doc:`glossary <../reference/glossary>` as the brief
 to build to, and go back to marketing for anything it does not cover.

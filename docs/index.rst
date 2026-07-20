@@ -15,9 +15,9 @@ bears the burden of retaining a business's paying clients and attracting new
 ones to expand it.
 
 They will often ask their data teams or specialists to build reports for them
-according to their needs, and they are then expected to use them to guide
-their workflows, spanning tasks across their job description, from daily
-chores to high-level, strategic decision-making.
+according to their needs, or they will receive reports served to them by the agencies
+they work with. They are then expected to use them to guide their workflows, spanning
+tasks across their job description, from daily chores to high-level, strategic decision-making.
 
 In the favorable scenario, they receive guidance through training, good
 documentation, and continuous support as they navigate the data sphere of
@@ -47,14 +47,14 @@ report consumers into the principles of data visualization and remind them
 of the theoretical underpinnings of their position, and a tutorial that
 walks an engineer through building the same pattern for real.
 
-The stage for this guide
+Contents of this guide
 ----------------------------
 
 This guide showcases a battle-hardened, standardized Power BI report template
 that can make information easily digestible by non-technical people. The
 subject of this adventure is a marketer who runs the email marketing efforts
 for a small brand and is called to consume reports built on the output of the
-platforms they use.
+platforms they use, for example Mailchimp or Klaviyo.
 
 Goals and outlook
 ---------------------
@@ -88,20 +88,24 @@ the full breakdown.
 Reading roadmap
 ~~~~~~~~~~~~~~~~~~~
 
-If you build the report, read two pages, in order:
+If you build reports, read two pages, in order:
 
 #. :doc:`explanation/one-canvas-philosophy`
 #. :doc:`tutorials/recreate-in-power-bi`
 
-If you read the report, start at :doc:`for-marketers` and go through it
+If you read/consume reports, start at :doc:`for-marketers` and go through it
 in order:
 
 #. :doc:`explanation/documentation-paradigm`, for why a report gets
    this kind of documentation at all.
 #. :doc:`tutorials/using-the-demo`, to learn the interaction model by
    using it.
-#. :doc:`how-to/read-your-email-report`, for the reading order that
-   fits what your own data shows.
+#. The how-to guides, for a job in hand:
+   :doc:`how-to/read-your-email-report` (the reading order that fits
+   what your own data shows), :doc:`how-to/clean-your-mailing-lists`,
+   :doc:`how-to/improve-open-rates`,
+   :doc:`how-to/improve-click-through-rate`, and
+   :doc:`how-to/prioritize-campaigns-by-revenue`.
 #. The reference, to look things up in as they come up:
    :doc:`reference/glossary`, :doc:`reference/data-model`,
    :doc:`reference/bookmark-shape`, and

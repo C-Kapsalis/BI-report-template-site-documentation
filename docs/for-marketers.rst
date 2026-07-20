@@ -23,12 +23,18 @@ How-to guides
 -----------------
 
 A reading order for the built-in bookmarks, branching on what your own
-data shows.
+data shows, plus a guide for each recurring job: cleaning a list,
+fixing a subject line, fixing a send's copy, and deciding what to send
+more of.
 
 .. toctree::
    :maxdepth: 1
 
    how-to/read-your-email-report
+   how-to/clean-your-mailing-lists
+   how-to/improve-open-rates
+   how-to/improve-click-through-rate
+   how-to/prioritize-campaigns-by-revenue
 
 Reference
 ------------
