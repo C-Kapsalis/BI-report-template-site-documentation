@@ -76,3 +76,15 @@ with field parameters, bookmarks, and the selection pane, and a reader
 can :doc:`rebuild it there themselves <../tutorials/recreate-in-power-bi>`.
 But the idea is tool-agnostic: separate the questions (bookmarks) from
 the machinery (one canvas), and both get better.
+
+Whose judgment this needs
+-----------------------------
+
+Building the canvas is a BI engineer's job; deciding what belongs on it
+is not. Which measure sits on the left axis versus the right, what
+counts as a healthy delivery rate, whether a bounce spike is routine or
+urgent, none of that is readable from the data model. It is a marketing
+judgment call, and this template only stays trustworthy if the engineer
+building it gets that judgment from the marketing team rather than
+guessing. Treat the :doc:`glossary <../reference/glossary>` as the brief
+to build to, and go back to marketing for anything it does not cover.

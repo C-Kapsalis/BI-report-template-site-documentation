@@ -71,8 +71,19 @@ exists and what this project does about it.
 Audience
 -----------
 
-This documentation serves two distinct readers, with different needs from
-it.
+This documentation serves two distinct readers, with very different
+amounts of it meant for each.
+
+Engineers, who build it
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This reader needs exactly two pages. :doc:`explanation/one-canvas-philosophy`
+makes the case for the pattern, including why a mechanically correct
+report still depends on a marketing team's judgment calls to be right.
+:doc:`tutorials/recreate-in-power-bi` is the short, practical build:
+three field parameters, one canvas, bookmarks, a hamburger menu,
+checked against the live demo as you go. That is the whole path for
+this reader; the rest of this site is written for the other one.
 
 Marketers, who read the report
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -80,49 +91,34 @@ Marketers, who read the report
 The primary reader needs to understand how to read and act on the report,
 not how to build it. Every page states what this reader will get from it in
 its first lines; jargon is defined once, in the glossary, and reused
-consistently everywhere else. This reader is served by the tutorial
-(learning the interaction model by using it), the how-to guides (a reading
-order that branches on what their own data shows), the reference glossary
-(one definition per metric, each stated with its unit of judgment), and the
-four explanation guides (the marketing thinking behind each built-in view).
+consistently everywhere else. This reader is served by everything else on
+this site: :doc:`explanation/documentation-paradigm` (why a report gets
+this kind of documentation at all), the tutorial (learning the interaction
+model by using it), the how-to guides (a reading order that branches on
+what their own data shows), the reference glossary (one definition per
+metric, each stated with its unit of judgment), and the remaining
+explanation guides (the marketing thinking behind each built-in view).
 
-Engineers, who build it
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Suggested reading order for a first visit: engineers start at
+:doc:`explanation/one-canvas-philosophy` and are done after the tutorial.
+Marketers start at :doc:`explanation/documentation-paradigm`, then the
+tutorial to learn by doing, then how-to guides when there is a job to
+finish, then reference when something needs to be looked up.
 
-The secondary reader is a data or BI engineer implementing this pattern for
-real, in their own Power BI tenant. This reader does not need a restatement
-of what a line and clustered column chart, a matrix, or a slicer is;
-`Microsoft's own documentation
-<https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-combo-chart>`_
-already covers those precisely. What they need is a worked walkthrough of
-assembling those ordinary building blocks into this specific pattern: three
-field parameters, one canvas, bookmarks, a hamburger menu. That is exactly
-what :doc:`tutorials/recreate-in-power-bi` provides, with the live demo as a
-working reference to build against and check the result.
-
-Building the report correctly is necessary but not sufficient. Every
-judgment call that makes the report actually useful, the metric definitions,
-the benchmarks, which unit belongs on which axis, belongs to the domain
-expert, not the engineer. An engineer implementing this pattern should treat
-the glossary and the reading-order how-to guide as the brief to build to,
-and go back to their marketing team, or whichever business function they are
-serving, to fill any gap those pages do not cover, rather than guessing.
-
-Suggested reading order for a first visit: the explanation piece for the
-why (:doc:`explanation/one-canvas-philosophy`), then the tutorial to learn
-by doing, then how-to guides when there is a job to finish, then reference
-when something needs to be looked up.
+If you are forking this repository to run your own copy of the demo
+itself, two more how-to guides cover that: :doc:`how-to/swap-in-your-own-data`
+and :doc:`how-to/deploy-to-vercel`. Neither belongs to either reader above;
+both are about maintaining this web demo, not about the Power BI report
+it teaches.
 
 .. toctree::
    :maxdepth: 1
 
-   explanation/documentation-paradigm
    explanation/one-canvas-philosophy
-   tutorials/using-the-demo
    tutorials/recreate-in-power-bi
+   explanation/documentation-paradigm
+   tutorials/using-the-demo
    how-to/read-your-email-report
-   how-to/swap-in-your-own-data
-   how-to/deploy-to-vercel
    reference/glossary
    reference/data-model
    reference/bookmark-shape
@@ -131,9 +127,16 @@ when something needs to be looked up.
    explanation/ctr-vs-ctor
    explanation/list-health-and-erosion
    explanation/campaigns-and-revenue
+   how-to/swap-in-your-own-data
+   how-to/deploy-to-vercel
 
 Live demo: `try the one-canvas email report
-<https://bi-report-template-site.vercel.app/>`_. The interactive tutorial
-lives at `bi-report-template-site.vercel.app/tutorial
-<https://bi-report-template-site.vercel.app/tutorial>`_; the written,
-prose form of the same walkthrough is :doc:`tutorials/using-the-demo`.
+<https://bi-report-template-site.vercel.app/>`_, or take `the coached,
+interactive tutorial <https://bi-report-template-site.vercel.app/tutorial>`_
+first. The written, prose form of the same tutorial, with screenshots, is
+:doc:`tutorials/using-the-demo`.
+
+Source: this documentation lives in `BI-report-template-site-documentation
+<https://github.com/C-Kapsalis/BI-report-template-site-documentation>`_,
+and the demo application itself lives in `BI-report-template-site
+<https://github.com/C-Kapsalis/BI-report-template-site>`_.

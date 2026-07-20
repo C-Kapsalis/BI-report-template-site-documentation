@@ -114,6 +114,6 @@ marketing team (or whichever function you built it for) and walk the
 glossary and the built-in views together; a mechanically correct report
 still fails its reader if the wrong measure sits on the wrong axis.
 
-Next: :doc:`swap real exports into the web demo
-<../how-to/swap-in-your-own-data>`, or read
-:doc:`why the pattern works <../explanation/one-canvas-philosophy>`.
+That hand-off is the whole job. The rest of this site, the glossary,
+the reading-order guide, the explanation pages, is written for the
+person reading the report, not the person who built it.

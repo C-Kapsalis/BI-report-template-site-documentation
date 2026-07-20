@@ -44,10 +44,12 @@ forever. See :doc:`one-canvas-philosophy` for the full case.
 What this looks like applied to a report
 -------------------------------------------
 
-- A tutorial that teaches the interaction model by using it, both as an
-  interactive, coached walkthrough in the app and as a written companion
-  page for a reader who cannot or would rather not use the interactive
-  one. See :doc:`../tutorials/using-the-demo`.
+- A tutorial that teaches the interaction model by using it: `an
+  interactive, coached walkthrough
+  <https://bi-report-template-site.vercel.app/tutorial>`_ in the app,
+  and a written companion page with a screenshot at every step,
+  :doc:`../tutorials/using-the-demo`, for a reader using a keyboard or
+  screen reader, or returning later to check one step.
 - How-to guides written to branch on what a reader's own data actually
   shows, not as one linear checklist, because two readers looking at two
   different reports are rarely solving the same problem. See
@@ -65,9 +67,9 @@ What this looks like applied to a report
 A future direction
 --------------------
 
-The same principle, that a report's state should be legible to someone
-who cannot or does not want to parse a chart visually, points past
-documentation and into the report itself. A planned companion tool would
+The same principle, that a report's state should be legible to a
+reader who cannot parse a chart visually, points past documentation
+and into the report itself. A planned companion tool would
 connect to a reader's own Power BI workspace, fetch a report's current
 state, and read it aloud: the natural extension of treating the matrix
 table in this project as the accessible alternative to the chart, applied
