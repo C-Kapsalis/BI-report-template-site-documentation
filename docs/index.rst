@@ -72,63 +72,51 @@ Audience
 -----------
 
 This documentation serves two distinct readers, with very different
-amounts of it meant for each.
-
-Engineers, who build it
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-This reader needs exactly two pages. :doc:`explanation/one-canvas-philosophy`
-makes the case for the pattern, including why a mechanically correct
-report still depends on a marketing team's judgment calls to be right.
-:doc:`tutorials/recreate-in-power-bi` is the short, practical build:
-three field parameters, one canvas, bookmarks, a hamburger menu,
-checked against the live demo as you go. That is the whole path for
-this reader; the rest of this site is written for the other one.
-
-Marketers, who read the report
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The primary reader needs to understand how to read and act on the report,
-not how to build it. Every page states what this reader will get from it in
-its first lines; jargon is defined once, in the glossary, and reused
-consistently everywhere else. This reader is served by everything else on
-this site: :doc:`explanation/documentation-paradigm` (why a report gets
-this kind of documentation at all), the tutorial (learning the interaction
-model by using it), the how-to guides (a reading order that branches on
-what their own data shows), the reference glossary (one definition per
-metric, each stated with its unit of judgment), and the remaining
-explanation guides (the marketing thinking behind each built-in view).
-
-Suggested reading order for a first visit: engineers start at
-:doc:`explanation/one-canvas-philosophy` and are done after the tutorial.
-Marketers start at :doc:`explanation/documentation-paradigm`, then the
-tutorial to learn by doing, then how-to guides when there is a job to
-finish, then reference when something needs to be looked up.
-
-If you are forking this repository to run your own copy of the demo
-itself, two more how-to guides cover that: :doc:`how-to/swap-in-your-own-data`
-and :doc:`how-to/deploy-to-vercel`. Neither belongs to either reader above;
-both are about maintaining this web demo, not about the Power BI report
-it teaches.
+amounts of it meant for each: :doc:`for-bi-engineers`, who build the
+report, and :doc:`for-marketers`, who read it. Each of those pages
+gathers everything meant for that reader; see the roadmap below for
+the full breakdown.
 
 .. toctree::
    :maxdepth: 1
 
-   explanation/one-canvas-philosophy
-   tutorials/recreate-in-power-bi
    explanation/documentation-paradigm
-   tutorials/using-the-demo
-   how-to/read-your-email-report
-   reference/glossary
-   reference/data-model
-   reference/bookmark-shape
-   reference/routes-and-components
-   explanation/deliverability-and-send-quality
-   explanation/ctr-vs-ctor
-   explanation/list-health-and-erosion
-   explanation/campaigns-and-revenue
+   explanation/one-canvas-philosophy
+   for-marketers
+   for-bi-engineers
    how-to/swap-in-your-own-data
    how-to/deploy-to-vercel
+
+Reading roadmap
+-------------------
+
+If you build the report, read two pages, in order:
+
+#. :doc:`explanation/one-canvas-philosophy`
+#. :doc:`tutorials/recreate-in-power-bi`
+
+If you read the report, start at :doc:`for-marketers` and go through it
+in order:
+
+#. :doc:`explanation/documentation-paradigm`, for why a report gets
+   this kind of documentation at all.
+#. :doc:`tutorials/using-the-demo`, to learn the interaction model by
+   using it.
+#. :doc:`how-to/read-your-email-report`, for the reading order that
+   fits what your own data shows.
+#. The reference, to look things up in as they come up:
+   :doc:`reference/glossary`, :doc:`reference/data-model`,
+   :doc:`reference/bookmark-shape`, and
+   :doc:`reference/routes-and-components`.
+#. The explanation guides behind each built-in view, in any order:
+   :doc:`explanation/deliverability-and-send-quality`,
+   :doc:`explanation/ctr-vs-ctor`,
+   :doc:`explanation/list-health-and-erosion`, and
+   :doc:`explanation/campaigns-and-revenue`.
+
+If you are forking this repository to run your own copy of the demo
+itself, rather than either reading or building the report it teaches:
+:doc:`how-to/swap-in-your-own-data` and :doc:`how-to/deploy-to-vercel`.
 
 Live demo: `try the one-canvas email report
 <https://bi-report-template-site.vercel.app/>`_, or take `the coached,
